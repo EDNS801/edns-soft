@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NotiKnock은 Apple 단축어를 통해 전달받은 알림을 iPhone에 보관합니다. 보관함 데이터는 기기에서 처리되며, 앱은 별도 계정 없이 사용할 수 있습니다.">
+  <meta name="color-scheme" content="light">
+  <title>NotiKnock 개인정보처리방침 | EDNS Soft</title>
+  <link rel="canonical" href="https://edns801.github.io/edns-soft/notiknock/privacy.html">
+  <link rel="alternate" hreflang="ko" href="https://edns801.github.io/edns-soft/notiknock/privacy.html">
+  <link rel="alternate" hreflang="en" href="https://edns801.github.io/edns-soft/notiknock/privacy-en.html">
+  <style>
+    :root { color-scheme: light; --ink: #172740; --muted: #58677a; --blue: #105bff; --line: #dce3ed; }
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 24px; }
+    body { margin: 0; color: var(--ink); background: #fafbfd; font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Malgun Gothic", sans-serif; font-size: 16px; line-height: 1.85; }
+    a { color: #154bb6; text-underline-offset: .2em; overflow-wrap: anywhere; }
+    a:hover { color: #06378e; }
+    a:focus-visible { outline: 3px solid var(--blue); outline-offset: 5px; border-radius: 2px; }
+    .skip { position: absolute; left: 12px; top: -100px; padding: 10px 16px; background: white; z-index: 2; }
+    .skip:focus { top: 12px; }
+    .wrap { width: min(900px, calc(100% - 48px)); margin-inline: auto; }
+    .site-header { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; padding-block: 25px; border-bottom: 1px solid var(--line); }
+    .brand { display: inline-flex; align-items: center; gap: 11px; font-size: 19px; font-weight: 800; color: var(--ink); text-decoration: none; }
+    .mark { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 11px; background: var(--blue); color: white; font-size: 13px; letter-spacing: -.5px; }
+    .languages { display: flex; flex-wrap: wrap; gap: 10px; font-size: 14px; }
+    .languages a { padding: 7px 13px; border: 1px solid var(--line); border-radius: 8px; background: white; text-decoration: none; font-weight: 600; }
+    .policy-header { padding-top: 54px; }
+    .eyebrow { margin: 0 0 12px; color: #38557e; font-size: 13px; font-weight: 700; letter-spacing: .08em; }
+    h1 { margin: 0; font-size: clamp(29px, 4.8vw, 42px); line-height: 1.35; letter-spacing: -.045em; word-break: keep-all; overflow-wrap: anywhere; }
+    .effective { margin: 18px 0 0; color: var(--muted); font-size: 14px; }
+    .intro { margin-top: 27px; font-size: 17px; }
+    p { margin: 15px 0 0; overflow-wrap: anywhere; }
+    .contents { padding: 26px 0 30px; margin-top: 32px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+    .contents h2 { margin: 0 0 12px; font-size: 17px; }
+    .contents ol { margin: 0; padding-left: 23px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px 30px; font-size: 14px; }
+    .contents a { color: var(--muted); }
+    section { margin-top: 38px; scroll-margin-top: 18px; }
+    section h2, section h3 { margin: 0 0 12px; font-size: 21px; line-height: 1.55; letter-spacing: -.02em; overflow-wrap: anywhere; }
+    .policy-end { display: flex; justify-content: flex-end; margin-top: 28px; font-size: 14px; }
+    footer { margin-top: 56px; padding-block: 25px 35px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px; display: flex; flex-wrap: wrap; gap: 8px 22px; justify-content: space-between; }
+    @media (max-width: 600px) {
+      .wrap { width: calc(100% - 36px); }
+      .site-header { padding-block: 18px; }
+      .brand { font-size: 17px; }
+      .languages { gap: 8px; font-size: 13px; }
+      .languages a { padding: 6px 10px; }
+      .policy-header { padding-top: 34px; }
+      .intro { font-size: 16px; }
+      .contents ol { grid-template-columns: minmax(0, 1fr); }
+      section { margin-top: 32px; }
+      section h2, section h3 { font-size: 20px; }
+    }
+    @media print {
+      body { background: white; font-size: 11pt; color: black; }
+      .wrap { width: 100%; }
+      .site-header, .contents, .skip, .policy-end { display: none; }
+      .policy-header { padding-top: 0; }
+      section h2, section h3 { break-after: avoid; }
+      p { orphans: 3; widows: 3; }
+      a { color: black; }
+    }
+  
+    .languages a[aria-current="page"] { color: #fff; background: #154bb6; border-color: #154bb6; }
+    .app-link { margin: 0 0 14px; font-size: 14px; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#policy">본문으로 이동</a>
+  <div class="wrap" id="top">
+    <header class="site-header">
+      <a class="brand" href="../" aria-label="EDNS Soft 홈페이지"><span class="mark" aria-hidden="true">ES</span>EDNS Soft</a>
+      <nav class="languages" aria-label="문서 언어">
+        <a href="privacy.html" lang="ko" hreflang="ko" aria-current="page">한국어</a>
+        <a href="privacy-en.html" lang="en" hreflang="en">English</a>
+      </nav>
+    </header>
+    <main id="policy">
+      <article aria-labelledby="policy-title">
+        <header class="policy-header">
+          <p class="app-link"><a href="./">NotiKnock 앱 소개</a></p>
+          <h1 id="policy-title">NotiKnock 개인정보처리방침</h1>
+          <p class="effective">NotiKnock의 최초 App Store 출시일부터 시행</p>
+          <p class="intro">NotiKnock은 Apple 단축어를 통해 전달받은 알림을 iPhone에 보관합니다. 보관함 데이터는 기기에서 처리되며, 앱은 별도 계정 없이 사용할 수 있습니다.</p>
+        </header>
+        <nav class="contents" aria-labelledby="contents-title">
+          <h2 id="contents-title">목차</h2>
+          <ol>
+            <li><a href="#data">처리 항목과 이용 목적</a></li>
+            <li><a href="#storage">기기 저장과 외부 서비스</a></li>
+            <li><a href="#retention">보관 기간과 삭제</a></li>
+            <li><a href="#support">문의 정보의 처리</a></li>
+            <li><a href="#rights">개인정보 권리와 문의</a></li>
+            <li><a href="#changes">방침 변경</a></li>
+          </ol>
+        </nav>
+        <section id="data" aria-labelledby="data-title">
+          <h2 id="data-title">처리 항목과 이용 목적</h2>
+          <p>설정한 단축어가 전달한 항목에 따라 알림의 제목, 부제목, 본문, 출처 앱 이름과 번들 ID, 알림 시각을 저장합니다. 앱은 저장 시각과 내부 기록 ID를 함께 기록합니다. 이 정보는 알림을 구분하고 날짜별 목록과 상세 화면을 표시하는 데 사용합니다. 초기 화면과 테마 선택도 기기에 저장합니다.</p>
+        </section>
+        <section id="storage" aria-labelledby="storage-title">
+          <h2 id="storage-title">기기 저장과 외부 서비스</h2>
+          <p>보관함은 iOS의 앱 저장 공간에 저장되며 파일 보호와 백업 제외 설정이 적용됩니다. 앱은 보관함 내용을 운영자의 서버나 제3자에게 전송하지 않으며, 자체 클라우드 동기화, 광고, 추적 또는 분석 기능을 사용하지 않습니다.</p>
+          <p>Apple 단축어의 공유와 iCloud 동기화에는 사용자의 Apple 설정과 <a href="https://www.apple.com/legal/privacy/kr/">Apple 개인정보처리방침</a>이 적용됩니다. 이 기능으로 사용자가 관리하는 단축어와 NotiKnock 보관함은 각각 별도로 저장됩니다.</p>
+        </section>
+        <section id="retention" aria-labelledby="retention-title">
+          <h2 id="retention-title">보관 기간과 삭제</h2>
+          <p>보관함은 기기에서 앱을 삭제할 때까지 유지됩니다. 새 기록을 중단하려면 Apple 단축어에서 연결한 알림 자동화를 끄세요. 기존 기록을 모두 지우려면 iPhone의 설정에서 일반, iPhone 저장 공간, NotiKnock 순으로 열고 ‘앱 삭제’를 선택하세요.</p>
+        </section>
+        <section id="support" aria-labelledby="support-title">
+          <h2 id="support-title">문의 정보의 처리</h2>
+          <p>사용자가 직접 이메일로 문의하면 발신 이메일 주소와 보낸 내용 및 첨부파일을 문의 답변과 요청 처리에 사용합니다. 문의의 송수신과 보관에는 카카오메일을 이용하며 <a href="https://www.kakao.com/policy/privacy?lang=ko">카카오 개인정보처리방침</a>이 적용됩니다.</p>
+          <p>운영자는 문의 처리가 끝나면 해당 정보를 삭제합니다. 법령에 따른 보존이 필요한 경우에는 필요한 범위와 기간에 한해 보관한 뒤 삭제합니다.</p>
+        </section>
+        <section id="rights" aria-labelledby="rights-title">
+          <h2 id="rights-title">개인정보 권리와 문의</h2>
+          <p>운영자가 보유한 개인정보의 열람, 정정, 삭제, 처리정지 또는 동의 철회를 아래 이메일로 요청할 수 있습니다. 법정대리인이나 적법한 대리인을 통해서도 요청할 수 있습니다.</p>
+          <p>개인정보 보호책임자 <br>이름 : 김민호<br>연락처 : <a href="mailto:edns801@kakao.com">edns801@kakao.com</a></p>
+          <p>한국에서 개인정보 침해 상담이나 분쟁조정이 필요하면 <a href="https://privacy.kisa.or.kr/counsel/privacy/InfoUse.do?tab=tab1">개인정보침해 신고센터</a> 또는 <a href="https://kopico.go.kr/">개인정보 분쟁조정위원회</a>를 이용할 수 있습니다.</p>
+        </section>
+        <section id="changes" aria-labelledby="changes-title">
+          <h2 id="changes-title">방침 변경</h2>
+          <p>방침을 변경하면 변경 내용과 적용일을 이 방침이 게시된 페이지에 안내합니다.</p>
+        </section>
+        <div class="policy-end"><a href="#top">맨 위로</a></div>
+      </article>
+    </main>
+    <footer><span>© 2026 EDNS Soft</span><a href="mailto:edns801@kakao.com">edns801@kakao.com</a></footer>
+  </div>
+</body>
+</html>
